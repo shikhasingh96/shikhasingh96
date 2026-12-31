@@ -1,9 +1,9 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=F77222&size=29&multiline=true&width=700&lines=Welcome+to+my+GitHub)](https://git.io/typing-svg)
 <h1 align = "center"> 👋 Hi, I’m Shikha Singh </h1>
 
-I'm a **dedicated and analytical-minded MSBA student** with over **4 + years of experience as a FP&A**, now actively seeking **full-time opportunities** to contribute to data-driven decision-making.
+I'm a **dedicated and analytical-minded MSBA student** with over **4 + years of experience as a FP&A**. FP&A analyst experienced in consolidating global financial and workforce data for Corporate Finance. Supports annual and long-range planning, develops forecasts in Excel and SQL, and creates Power BI dashboards to examine operating trends alongside monthly budget variance reports..
 
-📖 I'm currently pursuing my Master's student in **Business Analytics at California State University, East Bay (CSUEB)** and my passion for leveraging data science, predictive modeling, machine learning, and AI to solve complex real-world problems.
+📖 I have Master's in **Business Analytics at California State University, East Bay (CSUEB)** and my passion for leveraging data science, predictive modeling, machine learning, and AI to solve complex real-world problems.
 
 📍 Based in **California**, I’m open to opportunities globally.  
 
